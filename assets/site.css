@@ -325,3 +325,6 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .ask form { flex-direction: column; }
   .ask button { padding: 12px 20px; }
 }
+
+/* wine names are plain text so they can be highlighted and copied */
+.wine-name, .review h1 { user-select: text; -webkit-user-select: text; cursor: text; }
