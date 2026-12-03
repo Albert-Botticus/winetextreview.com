@@ -79,7 +79,7 @@ h3 { font: 600 15px var(--mono); text-transform: uppercase; letter-spacing: .05e
 .oneliner { margin: 10px 0 10px; font-size: 16px; line-height: 1.45; }
 .more { margin-top: auto; font: 13px var(--mono); text-transform: uppercase; letter-spacing: .05em; }
 .repeat { font-size: 14px; color: var(--stretched); margin: 0 0 10px; }
-.repeat::before { content: '\21BB\00a0'; }
+.repeat { font-weight: 600; }
 
 /* small (recent) cards: label strip on the left */
 .card-sm { grid-template-columns: 96px minmax(0, 1fr); }

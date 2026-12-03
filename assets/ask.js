@@ -13,7 +13,7 @@
       button.disabled = true;
       const item = document.createElement('div');
       item.className = 'qa';
-      item.innerHTML = '<div class="q"></div><div class="a">Thinking…</div>';
+      item.innerHTML = '<div class="q"></div><div class="a">Thinking...</div>';
       item.querySelector('.q').textContent = q;
       out.prepend(item);
       try {
