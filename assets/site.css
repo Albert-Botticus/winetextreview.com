@@ -160,6 +160,9 @@ p > a.more { display: inline-flex; gap: var(--s2); margin: 0; padding: 0 var(--s
 .pb-empty b { color: var(--ink-2); font-weight: 500; }
 .pb-cell.pb-wait { grid-column: span 2; }
 .pb-cell.pb-wait b { color: var(--ink-2); font-size: var(--t-md); line-height: 1.7; animation: pulse 1.6s ease-in-out infinite; }
+.pb-vint { margin-top: var(--s2); font-size: var(--t-xs); line-height: 1.45; color: var(--ink-2); }
+.pb-vint b { color: var(--ink); font-weight: 600; }
+.pb-vint span { color: var(--ink-2); }
 .pb-ship { margin-top: var(--s2); font-size: var(--t-xs); line-height: 1.45; color: var(--ink-2); }
 .pb-ship b { color: var(--ink); font-weight: 600; }
 p.pb-wait { font-size: var(--t-sm); color: var(--ink-2); animation: pulse 1.6s ease-in-out infinite; }
