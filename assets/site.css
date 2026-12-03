@@ -430,3 +430,23 @@ footer.foot a { padding: 12px 0; }
   .grid > .card, .today-grid > .card { grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
 }
 .sec-note a { padding: 13px 0; }
+
+/* 12/03 readability: how-to-read legend under the home hero */
+.legend { flex: 1 1 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); margin: var(--s3) 0 0; padding: var(--s3) 0 0; border-top: 1px solid var(--line, #e5e0da); }
+.legend div { margin: 0; }
+.legend dt { font-weight: 700; font-size: var(--t-sm); color: var(--ink); }
+.legend dd { margin: 2px 0 0; font-size: var(--t-sm); line-height: 1.45; color: var(--ink-2); }
+@media (max-width: 720px) { .legend { grid-template-columns: 1fr; gap: var(--s2); } }
+.sources details summary { cursor: pointer; list-style: none; }
+.sources details summary::-webkit-details-marker { display: none; }
+.sources details summary h2 { display: inline; }
+.sources details summary::after { content: " +"; color: var(--ink-2); font-size: var(--t-md); }
+.sources details[open] summary::after { content: " -"; }
+.sources details ol { margin-top: var(--s3); }
+/* Labels stay on one line so the three prices line up */
+.pb-cell dt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card-sm .pb-cell { padding-left: 10px; padding-right: 10px; }
+.card-sm .pb-cell dt { font-size: 11px; letter-spacing: -.01em; }
+/* Kind of price on each row */
+.rows .r-kind { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 9px; background: #eee9e3; color: var(--ink-2); vertical-align: 1px; }
+.rows .r-kind.k-retail { background: #e3efe6; color: #24553a; }
