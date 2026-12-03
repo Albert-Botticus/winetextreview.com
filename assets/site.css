@@ -167,11 +167,12 @@ p.pb-wait { font: 13px var(--mono); color: var(--wine); animation: pulse 1.6s ea
 
 /* small cards: stacked rows instead of columns */
 .card-sm .pb-grid { grid-auto-flow: row; grid-auto-columns: auto; }
-.card-sm .pb-cell { display: grid; grid-template-columns: 74px auto minmax(0, 1fr); align-items: baseline; gap: 8px; border-left: 0; border-top: 1px dashed var(--rule); padding: 4px 0; }
+.card-sm .pb-cell { display: grid; grid-template-columns: 82px minmax(0, 1fr); align-items: baseline; column-gap: 8px; row-gap: 0; border-left: 0; border-top: 1px dashed var(--rule); padding: 5px 0; }
 .card-sm .pb-cell:first-child { border-top: 0; padding-left: 0; }
 .card-sm .pb-cell dd { display: contents; }
 .card-sm .pb-cell b { font-size: 18px; }
-.card-sm .pb-cell span, .card-sm .pb-cell s { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: right; }
+/* store name / source on its own line under the price, never cut off */
+.card-sm .pb-cell span, .card-sm .pb-cell s { grid-column: 2; display: block; white-space: normal; overflow: visible; -webkit-line-clamp: unset; text-align: left; }
 
 /* verdict stamp */
 .stamp { display: inline-block; font: 600 12px/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; padding: 6px 9px 5px; border: 2px solid currentColor; border-radius: 3px; transform: rotate(-3deg); white-space: nowrap; }
