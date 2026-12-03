@@ -333,3 +333,13 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .history h3 { margin-top: 0; }
 .alts li { margin-bottom: 6px; }
 .stat-n small { font-size: .45em; color: var(--ink-2); }
+
+/* name is a link again, but dragging across it highlights the text instead of dragging the link */
+.wine-name a { color: inherit; text-decoration: none; -webkit-user-drag: none; user-select: text; -webkit-user-select: text; cursor: pointer; }
+.wine-name a:hover { color: var(--wine); }
+
+/* bottle shots fill the frame height; side whitespace in square studio shots is cropped */
+.bottle-frame { overflow: hidden; padding: 6px 0; }
+.bottle-frame img { height: 100%; width: auto; max-width: none; max-height: 100%; flex: none; }
+.card-sm { grid-template-columns: 104px minmax(0, 1fr); }
+.card-sm .bottle-frame { height: 230px; }

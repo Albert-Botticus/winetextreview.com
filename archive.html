@@ -12,7 +12,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=252bac8d">
+<link rel="stylesheet" href="/assets/site.css?v=2fe02b35">
 
 </head>
 <body>
@@ -75,23 +75,23 @@
 <td class="n">46%</td><td class="n"><b>—</b></td><td><span class="rating r-good">Good deal</span></td></tr>
 <tr data-svc="winetext" data-v="inflated">
 <td>Nov 20</td><td>WineText</td><td><a href="/offer/2026-11-20-winetext-9e6f76.html">2021 Famiglia Occello La Scoperta Barolo</a></td>
-<td class="n">$29.99</td><td class="n"><s>$100</s></td><td class="n">—</td><td class="n">$29.99<sup title="Wine Library shelf price: no other store found">WL</sup></td>
-<td class="n">70%</td><td class="n"><b>—</b></td><td><span class="rating r-fair">Fair price</span></td></tr>
+<td class="n">$29.99</td><td class="n"><s>$100</s></td><td class="n">—</td><td class="n">$24</td>
+<td class="n">70%</td><td class="n"><b>-4%</b></td><td><span class="rating r-fair">Fair price</span></td></tr>
 <tr data-svc="winetext" data-v="inflated">
 <td>Nov 19</td><td>WineText</td><td><a href="/offer/2026-11-19-winetext-72a671.html">2024 Terrescure Sìlei Bianco Toscana</a></td>
 <td class="n">$18.95</td><td class="n"><s>$36</s></td><td class="n">$36</td><td class="n">$11</td>
 <td class="n">47%</td><td class="n"><b>-54%</b></td><td><span class="rating r-fair">Fair price</span></td></tr>
-<tr data-svc="winetext" data-v="stretched">
+<tr data-svc="winetext" data-v="honest">
 <td>Nov 18</td><td>WineText</td><td><a href="/offer/2026-11-18-winetext-60e60f.html">2023 Kellerei St. Pauls Plötzner Pinot Bianco</a></td>
 <td class="n">$14.99</td><td class="n"><s>$27</s></td><td class="n">$29</td><td class="n">$31</td>
-<td class="n">44%</td><td class="n"><b>48%</b></td><td><span class="rating r-good">Good deal</span></td></tr>
-<tr data-svc="winetext" data-v="stretched">
+<td class="n">44%</td><td class="n"><b>48%</b></td><td><span class="rating r-great">Great deal</span></td></tr>
+<tr data-svc="winetext" data-v="inflated">
 <td>Nov 17</td><td>WineText</td><td><a href="/offer/2026-11-17-winetext-15bcaf.html">2022 Sommras Field Blend Napa Red</a></td>
-<td class="n">$37.50</td><td class="n"><s>$125</s></td><td class="n">$125</td><td class="n">$89.99<sup title="Wine Library shelf price: no other store found">WL</sup></td>
-<td class="n">70%</td><td class="n"><b>—</b></td><td><span class="rating r-good">Good deal</span></td></tr>
+<td class="n">$37.50</td><td class="n"><s>$125</s></td><td class="n">$125</td><td class="n">$65</td>
+<td class="n">70%</td><td class="n"><b>54%</b></td><td><span class="rating r-good">Good deal</span></td></tr>
 <tr data-svc="winetext" data-v="inflated">
 <td>Nov 16</td><td>WineText</td><td><a href="/offer/2026-11-16-winetext-be42b2.html">2023 Kalfu Molu Chardonnay</a></td>
-<td class="n">$14.95</td><td class="n"><s>$30</s></td><td class="n">—</td><td class="n">$14.99<sup title="Wine Library shelf price: no other store found">WL</sup></td>
+<td class="n">$14.95</td><td class="n"><s>$30</s></td><td class="n">—</td><td class="n">$5.99<sup title="Wine Library shelf price: no other store found">WL</sup></td>
 <td class="n">50%</td><td class="n"><b>—</b></td><td><span class="rating r-fair">Fair price</span></td></tr>
 <tr data-svc="winetext" data-v="inflated">
 <td>Nov 15</td><td>WineText</td><td><a href="/offer/2026-11-15-winetext-d5bc35.html">2022 Solar Ash Knights Valley Cabernet Sauvignon</a></td>
@@ -184,6 +184,7 @@
   <p>Reviews describe what the public record says about each wine; we have usually not tasted it. </p>
   <p class="small">&copy; 2026 WineText Review · <a href="/about.html">About &amp; corrections</a></p>
 </footer>
+<script>/* dragging across a wine name highlights it; only a plain click follows the link */(function(){var x=0,y=0;document.addEventListener("mousedown",function(e){x=e.clientX;y=e.clientY},true);document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wine-name a");if(!a)return;var moved=Math.abs(e.clientX-x)+Math.abs(e.clientY-y)>4;if(moved||String(window.getSelection()).trim().length>0)e.preventDefault()},true);document.addEventListener("dragstart",function(e){if(e.target.closest&&e.target.closest(".wine-name"))e.preventDefault()},true)})();</script>
 <script>window.WTR_ASK="https://winetextreview-bot.winetextreview.workers.dev";</script><script src="/assets/ask.js" defer></script>
 </body>
 </html>
