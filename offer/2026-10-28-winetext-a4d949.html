@@ -12,7 +12,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=2fe02b35">
+<link rel="stylesheet" href="/assets/site.css?v=be48250d">
 
 </head>
 <body>
@@ -26,7 +26,7 @@
 <article class="review c-red">
   <p class="kicker"><a href="/">Today</a> / WineText 3 pm email / Wednesday, October 28, 2026</p>
   <header class="review-head">
-    <figure class="bottle c-red has-photo"><div class="bottle-frame"><img src="/img/wl-151539.png" alt="Bottle of 2022 Tekstura Wine Co. Redford-Wetle Vineyard Pinot Noir" loading="eager" decoding="async" onerror="this.parentNode.classList.add('no-photo');this.remove()"></div><figcaption class="credit">Photo: <a href="https://winelibrary.com/wines/pinot-noir/2022-tekstura-redford-wetle-pinot-noir-151539" rel="nofollow noopener" target="_blank">Wine Library</a></figcaption></figure>
+    <figure class="bottle c-red has-photo"><div class="bottle-frame zoomable"><img src="/img/wl-151539-z.webp" alt="Bottle of 2022 Tekstura Wine Co. Redford-Wetle Vineyard Pinot Noir" loading="eager" decoding="async" onerror="this.parentNode.classList.add('no-photo');this.remove()"></div><figcaption class="credit">Photo: <a href="https://winelibrary.com/wines/pinot-noir/2022-tekstura-redford-wetle-pinot-noir-151539" rel="nofollow noopener" target="_blank">Wine Library</a></figcaption></figure>
     <div class="review-title">
       <h1>2022 Tekstura Wine Co. Redford-Wetle Vineyard Pinot Noir</h1>
       <p class="meta big">Eola-Amity Hills, Willamette Valley, Oregon, USA · Pinot Noir</p>
@@ -95,7 +95,8 @@
   <p>Reviews describe what the public record says about each wine; we have usually not tasted it. </p>
   <p class="small">&copy; 2026 WineText Review · <a href="/about.html">About &amp; corrections</a></p>
 </footer>
-<script>/* dragging across a wine name highlights it; only a plain click follows the link */(function(){var x=0,y=0;document.addEventListener("mousedown",function(e){x=e.clientX;y=e.clientY},true);document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wine-name a");if(!a)return;var moved=Math.abs(e.clientX-x)+Math.abs(e.clientY-y)>4;if(moved||String(window.getSelection()).trim().length>0)e.preventDefault()},true);document.addEventListener("dragstart",function(e){if(e.target.closest&&e.target.closest(".wine-name"))e.preventDefault()},true)})();</script>
+<script>/* dragging across a wine name highlights it; only a plain click follows the link */(function(){var x=0,y=0;document.addEventListener("mousedown",function(e){x=e.clientX;y=e.clientY},true);document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wine-name a");if(!a)return;var moved=Math.abs(e.clientX-x)+Math.abs(e.clientY-y)>4;if(moved||String(window.getSelection()).trim().length>0)e.preventDefault()},true);document.addEventListener("dragstart",function(e){if(e.target.closest&&e.target.closest(".wine-name"))e.preventDefault()},true)})();
+/* review page: hovering the bottle photo magnifies it where the mouse is */(function(){if(!window.matchMedia||!matchMedia("(hover:hover)").matches)return;var f=document.querySelector(".bottle-frame.zoomable");if(!f)return;var i=f.querySelector("img");if(!i)return;f.addEventListener("mousemove",function(e){var fr=f.getBoundingClientRect();var ox=e.clientX-fr.left-(fr.width-i.offsetWidth)/2,oy=e.clientY-fr.top-(fr.height-i.offsetHeight)/2;i.style.transformOrigin=ox+"px "+oy+"px";i.style.transform="scale(3)"});f.addEventListener("mouseleave",function(){i.style.transform=""})})();</script>
 <script>window.WTR_ASK="https://winetextreview-bot.winetextreview.workers.dev";</script><script src="/assets/ask.js" defer></script>
 </body>
 </html>
