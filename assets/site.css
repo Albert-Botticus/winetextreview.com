@@ -450,3 +450,4 @@ footer.foot a { padding: 12px 0; }
 /* Kind of price on each row */
 .rows .r-kind { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 9px; background: #eee9e3; color: var(--ink-2); vertical-align: 1px; }
 .rows .r-kind.k-retail { background: #e3efe6; color: #24553a; }
+.howto .legend { margin: var(--s4) 0 var(--s2); }
