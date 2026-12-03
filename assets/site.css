@@ -79,23 +79,23 @@ h3 { font: 600 15px var(--mono); text-transform: uppercase; letter-spacing: .05e
 .oneliner { margin: 10px 0 10px; font-size: 16px; line-height: 1.45; }
 .more { margin-top: auto; font: 13px var(--mono); text-transform: uppercase; letter-spacing: .05em; }
 .repeat { font-size: 14px; color: var(--stretched); margin: 0 0 10px; }
-.repeat::before { content: 'â†» '; }
+.repeat::before { content: '\21BB\00a0'; }
 
 /* small (recent) cards: label strip on the left */
 .card-sm { grid-template-columns: 96px minmax(0, 1fr); }
-.card-sm .bottle, .card-sm .bottle-frame { height: 100%; }
-.card-sm .bottle-frame { min-height: 170px; border-right: 1px solid var(--rule); }
+.card-sm .bottle { align-self: start; }
+.card-sm .bottle-frame { height: 190px; margin-top: 14px; }
 
 /* big (today) cards: photo on top when narrow, beside the text when wide */
 .card-big { border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--paper-2); grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
 .card-big .card-body { padding: 18px 22px 20px; }
 .card-big h3 { font-size: 30px; }
-.card-big .bottle-frame { height: 210px; border-bottom: 1px solid var(--rule); }
+.card-big .bottle-frame { height: 240px; }
 /* a day with a single offer: photo beside the text */
 @media (min-width: 760px) {
   .today-1 .card-big { grid-template-columns: 280px minmax(0, 1fr); grid-template-rows: 1fr; }
-  .today-1 .card-big .card-fig, .today-1 .card-big .bottle, .today-1 .card-big .bottle-frame { height: 100%; }
-  .today-1 .card-big .bottle-frame { min-height: 360px; border-bottom: 0; border-right: 1px solid var(--rule); }
+  .today-1 .card-big .bottle { align-self: center; }
+  .today-1 .card-big .bottle-frame { height: 380px; }
   .today-1 .card-big h3 { font-size: 40px; }
   .today-1 .card-big .card-body { padding: 24px 30px 24px; }
 }
@@ -103,8 +103,12 @@ h3 { font: 600 15px var(--mono); text-transform: uppercase; letter-spacing: .05e
 
 /* bottle photo / typographic label fallback */
 .bottle { margin: 0; }
-.bottle-frame { position: relative; overflow: hidden; container-type: inline-size; background: var(--lb-bg); color: var(--lb-ink); }
-.bottle-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 4px; background: #fff; }
+/* Just the bottle: no coloured strip, no frame. White studio backgrounds melt into the card
+   (multiply), so a bottle shot reads as a bottle standing on the page. */
+.bottle-frame { position: relative; display: flex; align-items: center; justify-content: center; background: transparent !important; border: 0 !important; padding: 10px 6px; }
+.bottle-frame img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; mix-blend-mode: multiply; }
+.bottle-frame .drawn { height: 88%; width: auto; max-width: 100%; opacity: .92; }
+.lbl { display: none !important; }
 .c-red { --lb-bg: #5b1526; --lb-ink: #f4e6d4; --lb-acc: #d1a25e; }
 .c-white { --lb-bg: #ece0b3; --lb-ink: #3a3115; --lb-acc: #8d7330; }
 .c-rose { --lb-bg: #f1cabd; --lb-ink: #5a2230; --lb-acc: #b5586a; }
@@ -199,7 +203,7 @@ p.pb-wait { font: 13px var(--mono); color: var(--wine); animation: pulse 1.6s ea
 /* review page */
 .review { max-width: 900px; padding-top: 30px; }
 .review-head { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 32px; align-items: start; margin-bottom: 8px; }
-.review-head .bottle-frame { aspect-ratio: 3 / 4; border: 1px solid var(--rule); border-radius: 3px; }
+.review-head .bottle-frame { height: 420px; }
 .review-head h1 { margin-bottom: 8px; }
 .verdict-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 10px 0 12px; }
 .scores-mini { font: 13px var(--mono); color: var(--ink-2); }
@@ -303,7 +307,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .card-big { box-shadow: 4px 4px 0 var(--paper-2); }
   .card-big .card-body { padding: 14px 16px 16px; }
   .card-big h3 { font-size: 27px; }
-  .card-big .bottle-frame { height: 180px; }
+  .card-big .bottle-frame { height: 220px; }
   .card-sm { grid-template-columns: 76px minmax(0, 1fr); }
   .card-sm .card-body { padding: 14px 14px; }
   .card-big .pb-cell { padding-left: 8px; padding-right: 6px; }
@@ -312,7 +316,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .review { padding-top: 20px; }
   .review-head { grid-template-columns: 1fr; gap: 16px; }
   .review-head .bottle { max-width: 240px; }
-  .review-head .bottle-frame { aspect-ratio: 4 / 3; }
+  .review-head .bottle-frame { height: 300px; }
   .ld { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "l v" "b b"; }
   .ld-l { grid-area: l; } .ld-v { grid-area: v; } .ld-bar { grid-area: b; height: 10px; }
   .headline { font-size: 21px; }
