@@ -454,3 +454,16 @@ footer.foot a { padding: 12px 0; }
 .rows .r-kind { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 9px; background: #eee9e3; color: var(--ink-2); vertical-align: 1px; }
 .rows .r-kind.k-retail { background: #e3efe6; color: #24553a; }
 .howto .legend { margin: var(--s4) 0 var(--s2); }
+
+/* Announced promotions (12/03): "Coming up" list on the home page, note on released wines */
+.coming-up { margin-bottom: var(--s7); }
+.cu-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
+.cu-list li { display: flex; gap: var(--s4); align-items: baseline; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s4) var(--s5); }
+.cu-date { flex: 0 0 7.5em; font: 600 var(--t-sm)/1.3 var(--sans); color: var(--wine, var(--ink)); }
+.cu-what { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.cu-claims, .cu-status { font-size: var(--t-sm); line-height: 1.4; color: var(--ink-2); }
+.announced { font-size: var(--t-sm); line-height: 1.45; color: var(--ink-2); }
+.announced b { color: var(--ink); font-weight: 600; }
+.announced-box { margin: var(--s5) 0; }
+.announced-box p + p { margin-top: var(--s2); }
+@media (max-width: 520px) { .cu-list li { flex-direction: column; gap: var(--s1); } .cu-date { flex: none; } }
