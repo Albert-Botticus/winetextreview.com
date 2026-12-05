@@ -489,3 +489,18 @@ footer.foot a { padding: 12px 0; }
 .signup-out:empty { display: none; }
 .signup-out { margin-top: var(--s3); color: var(--ink); }
 .signup.compact { padding: var(--s4); }
+
+/* sponsors (shared footer): founding sponsor + technology partner; kept quieter than the wine content */
+.sponsors { border-bottom: 1px solid var(--line); padding-bottom: var(--s4); margin-bottom: var(--s4); }
+.sp-head { font: 600 var(--t-lg)/1.3 var(--serif); color: var(--ink); margin-bottom: var(--s3); }
+.sp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); }
+.sp-item { display: flex; gap: var(--s3); align-items: flex-start; }
+.sp-logo { flex: none; width: 40px; height: 40px; border-radius: 8px; }
+.sponsors p { margin: 0; }
+.sp-role { font: 700 11px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.sp-name { font: 600 var(--t-md)/1.3 var(--serif); color: var(--ink); margin-top: 2px; }
+.sp-blurb { font-size: var(--t-sm); color: var(--ink-2); margin-top: 2px; }
+.sp-cta { font-size: var(--t-sm); margin-top: 6px; }
+.sp-cta a { color: var(--wine); font-weight: 600; }
+.sp-note { font-size: var(--t-xs); color: var(--ink-2); margin-top: var(--s3) !important; }
+@media (max-width: 640px) { .sp-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s3); } }
