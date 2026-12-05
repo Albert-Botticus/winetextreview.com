@@ -24,6 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=539efd07">
 
+
 </head>
 <body>
 <div class="age-note">For adults 21+. Please drink responsibly.</div>
@@ -310,5 +311,6 @@
 <script>/* dragging across a wine name highlights it; only a plain click follows the link */(function(){var x=0,y=0;document.addEventListener("mousedown",function(e){x=e.clientX;y=e.clientY},true);document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".wine-name a");if(!a)return;var moved=Math.abs(e.clientX-x)+Math.abs(e.clientY-y)>4;if(moved||String(window.getSelection()).trim().length>0)e.preventDefault()},true);document.addEventListener("dragstart",function(e){if(e.target.closest&&e.target.closest(".wine-name"))e.preventDefault()},true)})();
 /* review page: hovering the bottle photo magnifies it where the mouse is */(function(){if(!window.matchMedia||!matchMedia("(hover:hover)").matches)return;var f=document.querySelector(".bottle-frame.zoomable");if(!f)return;var i=f.querySelector("img");if(!i)return;f.addEventListener("mousemove",function(e){var fr=f.getBoundingClientRect();var ox=e.clientX-fr.left-(fr.width-i.offsetWidth)/2,oy=e.clientY-fr.top-(fr.height-i.offsetHeight)/2;i.style.transformOrigin=ox+"px "+oy+"px";i.style.transform="scale(3)"});f.addEventListener("mouseleave",function(){i.style.transform=""})})();</script>
 <script>window.WTR_ASK="https://winetextreview-bot.winetextreview.workers.dev";</script><script src="/assets/ask.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;2a9ad31a34bc4eaca013f732e6d2564a&quot;}'></script>
 </body>
 </html>
