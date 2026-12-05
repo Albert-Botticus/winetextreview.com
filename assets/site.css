@@ -259,10 +259,10 @@ p.pb-wait { font-size: var(--t-sm); color: var(--ink-2); animation: pulse 1.6s e
 
 /* scores */
 .scorelist { list-style: none; padding: 0; }
-.scorelist li { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: var(--s3); align-items: start; padding: var(--s3) 0; border-bottom: 1px solid var(--line); font-size: var(--t-sm); line-height: 1.4; }
+.scorelist li { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: var(--s3); align-items: baseline; padding: var(--s3) 0; border-bottom: 1px solid var(--line); font-size: var(--t-sm); line-height: 1.4; }
 .scorelist li:first-child { padding-top: 0; }
 .scorelist li:last-child { border-bottom: 0; padding-bottom: 0; }
-.scorelist b { font: 700 var(--t-xl)/1.15 var(--sans); grid-row: 1 / span 2; }
+.scorelist b { font: 700 var(--t-xl)/1.15 var(--sans); grid-row: 1; font-variant-numeric: tabular-nums; }
 .scorelist .who { font-weight: 500; }
 .scorelist .sub { grid-column: 2; display: flex; align-items: center; gap: var(--s3); flex-wrap: wrap; margin-top: 6px; color: var(--ink-2); }
 .scorelist .sub a { padding: 12px 0; margin: -12px 0; }
