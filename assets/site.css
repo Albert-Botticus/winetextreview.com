@@ -524,3 +524,6 @@ footer.foot .social a:hover img { opacity: .8; }
 .scorelist .nolink { color: var(--ink-2); font-size: var(--t-xs, .8125rem); }
 .medal-note { margin-top: var(--s3); color: var(--ink-2); }
 .st-vintage-chart, .st-not-a-review { background: var(--warn-tint); color: var(--warn); }
+
+/* Research notes sit inside .sources, whose li padding was overriding the bullet indent (12/05) */
+.sources .notes li { padding: var(--s3) 0 var(--s3) var(--s5); }
