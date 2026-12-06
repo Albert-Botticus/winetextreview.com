@@ -504,3 +504,9 @@ footer.foot a { padding: 12px 0; }
 .sp-cta a { color: var(--wine); font-weight: 600; }
 .sp-note { font-size: var(--t-xs); color: var(--ink-2); margin-top: var(--s3) !important; }
 @media (max-width: 640px) { .sp-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s3); } }
+
+/* Facebook + X icons in the footer (12/05) */
+footer.foot .social { display: inline-flex; gap: 14px; vertical-align: middle; margin-left: 10px; }
+footer.foot .social a { padding: 10px 0; display: inline-flex; }
+footer.foot .social img { display: block; width: 24px; height: 24px; }
+footer.foot .social a:hover img { opacity: .8; }
