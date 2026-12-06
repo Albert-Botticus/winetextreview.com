@@ -510,3 +510,6 @@ footer.foot .social { display: inline-flex; gap: 14px; vertical-align: middle; m
 footer.foot .social a { padding: 10px 0; display: inline-flex; }
 footer.foot .social img { display: block; width: 24px; height: 24px; }
 footer.foot .social a:hover img { opacity: .8; }
+
+/* Score qualifiers ("Platinum", "Gold medal") sit before the critic name, not in the number column (12/05) */
+.scorelist .award { font-weight: 700; color: var(--ink); }
