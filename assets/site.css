@@ -523,3 +523,4 @@ footer.foot .social a:hover img { opacity: .8; }
 .scorelist .why { grid-column: 2; margin-top: 6px; color: var(--ink-2); font-size: var(--t-xs, .8125rem); line-height: 1.45; }
 .scorelist .nolink { color: var(--ink-2); font-size: var(--t-xs, .8125rem); }
 .medal-note { margin-top: var(--s3); color: var(--ink-2); }
+.st-vintage-chart, .st-not-a-review { background: var(--warn-tint); color: var(--warn); }
