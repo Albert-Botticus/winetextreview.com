@@ -527,3 +527,26 @@ footer.foot .social a:hover img { opacity: .8; }
 
 /* Research notes sit inside .sources, whose li padding was overriding the bullet indent (12/05) */
 .sources .notes li { padding: var(--s3) 0 var(--s3) var(--s5); }
+
+/* Reader reviews (12/07) */
+.reader .rr-list { list-style: none; margin: var(--s4) 0; padding: 0; }
+.reader .rr-list li { padding: var(--s3) 0; border-top: 1px solid var(--line); }
+.reader .rr-list p { margin-top: var(--s1); }
+.rr-stars { color: var(--wine); letter-spacing: 1px; }
+.rr-stars .rr-off { color: var(--line-2); }
+.rr-form { margin-top: var(--s4); display: grid; gap: var(--s3); }
+.reader { margin: var(--s5) 0; }
+.rr-rate { border: 0; padding: 0; margin: 0; }
+.rr-pick { display: inline-flex; flex-direction: row-reverse; }
+.rr-rate legend { font-weight: 600; margin-bottom: var(--s1); padding: 0; }
+.rr-rate input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.rr-rate label { font-size: 30px; line-height: 1; color: var(--line-2); cursor: pointer; padding: 2px 3px; }
+.rr-rate input:checked ~ label, .rr-rate label:hover, .rr-rate label:hover ~ label { color: var(--wine); }
+.rr-rate input:focus-visible + label { outline: 3px solid var(--wine); border-radius: 3px; }
+.rr-form textarea, .rr-form input[name=name] { font: 400 var(--t-md)/1.4 var(--sans); color: var(--ink); padding: var(--s2) var(--s3); border: 1px solid var(--line-2); border-radius: var(--radius-sm); background: var(--surface); width: 100%; box-sizing: border-box; }
+.rr-row { display: flex; gap: var(--s2); }
+.rr-row input { flex: 1; min-width: 0; min-height: 46px; }
+.rr-form button { min-height: 46px; font: 600 var(--t-md)/1 var(--sans); background: var(--wine); color: #fff; border: 0; border-radius: var(--radius-sm); padding: 0 var(--s5); cursor: pointer; }
+.rr-form button:hover { background: var(--wine-dark); }
+.rr-form button:disabled { opacity: .55; cursor: default; }
+.reader .hp { position: absolute; left: -9999px; }

@@ -25,7 +25,7 @@
 <meta name="theme-color" content="#7b1e34">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=56b877c8">
+<link rel="stylesheet" href="/assets/site.css?v=9eea04e4">
 <!-- Google Analytics (consent mode) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-14ENZHQ1P3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});
@@ -74,6 +74,18 @@ gtag('js',new Date());gtag('config','G-14ENZHQ1P3');</script><!-- End Google Ana
         <figure class="ladder" aria-label="Price per bottle compared"><div class="ld ld-next" title="Next best price: $29"><span class="ld-l">Next best price<small>GrandWineCellar.com</small></span><span class="ld-bar"><i style="width:100.0%"></i></span><b class="ld-v">$29</b></div><div class="ld ld-was" title="Their &quot;was&quot; price: $27"><span class="ld-l">Their &quot;was&quot; price<small>claimed</small></span><span class="ld-bar"><i style="width:93.1%"></i></span><b class="ld-v">$27</b></div><div class="ld ld-next" title="Wine Library website: $19.99"><span class="ld-l">Wine Library website<small>same company as WineText</small></span><span class="ld-bar"><i style="width:68.9%"></i></span><b class="ld-v">$19.99</b></div><div class="ld ld-under" title="WineText price: $14.99"><span class="ld-l">WineText price<small>1-11 bottles; +$3 a bottle shipping</small></span><span class="ld-bar"><i style="width:51.7%"></i></span><b class="ld-v">$14.99</b></div><div class="ld ld-case" title="WineText case price: $14.99"><span class="ld-l">WineText case price<small>12+ bottles, ships free</small></span><span class="ld-bar"><i style="width:51.7%"></i></span><b class="ld-v">$14.99</b></div><figcaption class="s-good"><b>$14.01</b> less a bottle than the next best store (GrandWineCellar.com). Both prices are before shipping.</figcaption></figure>
         <p class="plain">$14.99 a bottle here. The next best US store we verified, GrandWineCellar.com (NY), charges $29 a bottle (sold by the case of 12), and My Wine Connection (VA) charges $32.99. So their &quot;was $27&quot; is in line with what other stores charge, and you save about $14 a bottle against the next best store. Wine Library&#39;s own everyday shelf price is $19.99, so against that the saving is $5. Shipping is separate: WineText adds $3 a bottle if you buy fewer than 12 and ships a full case free; other stores charge their own shipping.</p>
       </section>
+      <section class="panel reader" data-offer="2026-11-18-winetext-60e60f" aria-labelledby="rr-h">
+  <h2 id="rr-h">Have you tried it? Leave a review here!</h2>
+  <p class="small">No reader reviews yet. Be the first.</p>
+  <form class="rr-form" novalidate>
+    <fieldset class="rr-rate"><legend>Your rating</legend><div class="rr-pick"><input type="radio" id="rr-5" name="rating" value="5"><label for="rr-5" title="5 stars">★</label><input type="radio" id="rr-4" name="rating" value="4"><label for="rr-4" title="4 stars">★</label><input type="radio" id="rr-3" name="rating" value="3"><label for="rr-3" title="3 stars">★</label><input type="radio" id="rr-2" name="rating" value="2"><label for="rr-2" title="2 stars">★</label><input type="radio" id="rr-1" name="rating" value="1"><label for="rr-1" title="1 star">★</label></div></fieldset>
+    <label class="vh" for="rr-text">Your review</label><textarea id="rr-text" name="text" maxlength="1500" rows="3" placeholder="How was it? Would you buy it again?" required></textarea>
+    <div class="rr-row"><label class="vh" for="rr-name">Your name</label><input id="rr-name" name="name" maxlength="40" autocomplete="given-name" placeholder="First name (optional)"><button>Send review</button></div>
+    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  </form>
+  <p class="rr-out small" aria-live="polite"></p>
+  <p class="small">Reviews appear after a quick check, usually within a day.</p>
+</section>
       <section class="ask" data-offer="2026-11-18-winetext-60e60f">
   <h2>Ask about this wine</h2>
   <p class="small">Answers come from our research notes and a wine knowledge base. A machine writes them, so double-check anything important.</p>
@@ -140,6 +152,7 @@ gtag('js',new Date());gtag('config','G-14ENZHQ1P3');</script><!-- End Google Ana
 /* review page: hovering the bottle photo magnifies it where the mouse is */(function(){if(!window.matchMedia||!matchMedia("(hover:hover)").matches)return;var f=document.querySelector(".bottle-frame.zoomable");if(!f)return;var i=f.querySelector("img");if(!i)return;f.addEventListener("mousemove",function(e){var fr=f.getBoundingClientRect();var ox=e.clientX-fr.left-(fr.width-i.offsetWidth)/2,oy=e.clientY-fr.top-(fr.height-i.offsetHeight)/2;i.style.transformOrigin=ox+"px "+oy+"px";i.style.transform="scale(3)"});f.addEventListener("mouseleave",function(){i.style.transform=""})})();</script>
 <script>window.WTR_ASK="https://winetextreview-bot.winetextreview.workers.dev";</script><script src="/assets/ask.js" defer></script>
 <script src="/assets/signup.js" defer></script>
+<script src="/assets/reader-review.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;2a9ad31a34bc4eaca013f732e6d2564a&quot;}'></script>
 <!-- Cookie notice --><script>(function(){var k='cookie-choice';try{if(localStorage.getItem(k))return}catch(e){return}
 function go(){var d=document.createElement('div');d.setAttribute('role','region');d.setAttribute('aria-label','Cookie notice');

@@ -25,7 +25,7 @@
 <meta name="theme-color" content="#7b1e34">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=56b877c8">
+<link rel="stylesheet" href="/assets/site.css?v=9eea04e4">
 <!-- Google Analytics (consent mode) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-14ENZHQ1P3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});
@@ -82,6 +82,7 @@ gtag('js',new Date());gtag('config','G-14ENZHQ1P3');</script><!-- End Google Ana
 /* review page: hovering the bottle photo magnifies it where the mouse is */(function(){if(!window.matchMedia||!matchMedia("(hover:hover)").matches)return;var f=document.querySelector(".bottle-frame.zoomable");if(!f)return;var i=f.querySelector("img");if(!i)return;f.addEventListener("mousemove",function(e){var fr=f.getBoundingClientRect();var ox=e.clientX-fr.left-(fr.width-i.offsetWidth)/2,oy=e.clientY-fr.top-(fr.height-i.offsetHeight)/2;i.style.transformOrigin=ox+"px "+oy+"px";i.style.transform="scale(3)"});f.addEventListener("mouseleave",function(){i.style.transform=""})})();</script>
 <script>window.WTR_ASK="https://winetextreview-bot.winetextreview.workers.dev";</script><script src="/assets/ask.js" defer></script>
 <script src="/assets/signup.js" defer></script>
+<script src="/assets/reader-review.js" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;2a9ad31a34bc4eaca013f732e6d2564a&quot;}'></script>
 <!-- Cookie notice --><script>(function(){var k='cookie-choice';try{if(localStorage.getItem(k))return}catch(e){return}
 function go(){var d=document.createElement('div');d.setAttribute('role','region');d.setAttribute('aria-label','Cookie notice');
