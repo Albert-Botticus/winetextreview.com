@@ -76,7 +76,7 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--s5) var(--s7); }
 .hero h1 { margin-bottom: var(--s3); }
 .hero.home h1 { font-size: 34px; }
 .hero.home { padding: var(--s5) 0 var(--s4); max-width: none; display: flex; align-items: baseline; gap: var(--s2) var(--s6); flex-wrap: wrap; }
-.hero.home h1 { margin: 0; flex: none; }
+.hero.home h1 { margin: 0; flex: 0 1 auto; min-width: 0; } /* may shrink and wrap: flex none pushed the headline off phone screens */
 .hero.home .lede { flex: 1 1 420px; font-size: var(--t-md); }
 .lede { font-size: var(--t-lg); line-height: 1.5; color: var(--ink-2); max-width: 68ch; }
 
@@ -305,6 +305,15 @@ p.pb-wait { font-size: var(--t-sm); color: var(--ink-2); animation: pulse 1.6s e
 .rows .r-tag { font-size: var(--t-sm); font-weight: 400; color: var(--ink-2); margin-left: 6px; white-space: nowrap; }
 .rows .r-price { font-size: var(--t-md); font-weight: 700; text-align: right; white-space: nowrap; }
 .rows .r-note { grid-column: 1 / -1; font-size: var(--t-sm); line-height: 1.45; color: var(--ink-2); max-width: 78ch; }
+/* The right-hand column is for short things (a price). It may never take more than 45% of the row or refuse to wrap:
+   on 12/10 a long publisher name in it squeezed the article title to zero width on phones (one letter per line). */
+.rows li { grid-template-columns: minmax(0, 1fr) fit-content(45%); }
+.rows .r-price { white-space: normal; overflow-wrap: anywhere; }
+.rows .r-name, .rows .r-note { overflow-wrap: anywhere; }
+.rows .r-tag { white-space: normal; }
+/* Worth Reading: one column. Title, then publisher and date, then the note, all on the same left edge. */
+.reads li { grid-template-columns: minmax(0, 1fr); }
+.reads .r-price { text-align: left; font-size: var(--t-sm); font-weight: 400; color: var(--ink-2); }
 
 /* tables */
 .listings, .archive { width: 100%; border-collapse: collapse; font-size: var(--t-sm); line-height: 1.4; }
