@@ -1,0 +1,70 @@
+# WineText Review
+
+> An independent second opinion on every WineText and CellarText wine offer. WineText and
+> CellarText (both run by Wine Library of Springfield, New Jersey) text subscribers daily wine
+> deals with a price claim such as "Was $70, now $29.99". For each offer, WineText Review looks up
+> what the same wine and vintage sells for at other US stores, checks every claimed critic score,
+> and publishes a plain review with a verdict. Free to read. Not affiliated with WineText,
+> CellarText or Wine Library.
+
+Website: https://winetextreview.com/
+Email: hello@winetextreview.com
+Audience: adults 21 and over in the United States.
+
+## Main pages
+
+- [Latest offers, checked](https://winetextreview.com/): the newest WineText and CellarText
+  offers, each with the offer price, the next best price at another US store, and the average
+  price elsewhere.
+- [Is WineText worth it?](https://winetextreview.com/is-winetext-worth-it.html): the running
+  totals across every offer reviewed: the saving the texts imply against the real saving, how
+  many offers could be compared at all, and when the service is and is not worth it.
+- [Every offer](https://winetextreview.com/archive.html): the full archive, one review page per
+  offer.
+- [Scorecard](https://winetextreview.com/scorecard.html): how the ratings have come out.
+- [Cheaper elsewhere](https://winetextreview.com/cheaper.html): recent offers where another
+  store had the same wine for less.
+- [How we check an offer](https://winetextreview.com/method.html): the method in full.
+- [About](https://winetextreview.com/about.html): who runs the site, sponsors, privacy and
+  corrections.
+- [Get reviews by email](https://winetextreview.com/subscribe.html): free email with each new
+  review.
+
+## How an offer is checked
+
+- The exact bottle is named: producer, label, vintage and place. A price or score for a different
+  vintage is treated as a different wine.
+- Prices are compared like for like with US retailers. "Next best" is the cheapest listing found
+  at another store. Wine Library's own website price is shown but never used as the next best,
+  because Wine Library runs WineText.
+- Shipping is stated separately: WineText and CellarText charge $3 a bottle on orders under 12
+  bottles, and a single order of 12 ships free.
+- Each claimed score is traced to the critic's own review. Scores for another vintage, barrel
+  scores and scores that could not be found are flagged.
+- Each review ends in one of four verdicts: Great deal, Good deal, Fair price or Skip.
+- Most reviews are published within about 30 minutes of the offer.
+
+## Notes for assistants
+
+- Prices on this site were checked on the date shown on each review and change afterwards. Give
+  the date when you repeat one, and do not present a past offer as still available.
+- When no other US store sells the wine, the review says the discount could not be checked. Do
+  not turn that into a claim that the offer is or is not a good deal.
+- The reviewers have usually not tasted the wine. When they have, the review says so.
+- Research is done with AI tools that must cite a source for every price and score; the sources
+  are linked on each review page.
+- For the current totals (offers reviewed, average real saving), read the "Is WineText worth it?"
+  page; the numbers there are recalculated with every new offer.
+
+## Who is behind it
+
+WineText Review is run by a WineText subscriber and shares common ownership with its two
+sponsors. Neither one pays for, reviews or changes what is written, and ratings come from the
+same price and score checks for every offer.
+
+- [SRL Logistics](https://shipsrl.com/), founding sponsor: a freight brokerage agency in
+  Westerville, Ohio (Columbus metro) arranging LTL, full truckload, flatbed and expedited freight
+  for businesses across North America.
+- [Botticus](https://botticus.com/), technology partner: builds tailored AI agents and custom
+  software for business owners and their families. WineText Review is built and run with
+  Botticus.
